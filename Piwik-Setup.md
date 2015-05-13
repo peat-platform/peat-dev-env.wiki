@@ -1,4 +1,4 @@
-After running `vagrant up` Piwik can be accessed at `http://dev.openi-ict.eu:8888/piwik`. If this is the first time accessing it you will see the screen below and some additional setup is required.
+After running `vagrant up` Piwik can be accessed at `http://dev.peat-platform:8888/piwik`. If this is the first time accessing it you will see the screen below and some additional setup is required.
 
 ![](https://github.com/OPENi-ict/openi-dev-env/blob/master/docs/images/Piwik%201.png)
 
@@ -34,7 +34,7 @@ Below is the default dashboard layout
 
 ![](https://github.com/OPENi-ict/openi-dev-env/blob/master/docs/images/Piwik%2010.png)
 
-To use the OPENi plugins you need to go to the top-right corner and `Settings -> Plugins` and activate these
+To use the plugins you need to go to the top-right corner and `Settings -> Plugins` and activate these
 
 ![](https://github.com/OPENi-ict/openi-dev-env/blob/master/docs/images/Piwik%2012.png)
 
